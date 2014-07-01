@@ -27,9 +27,11 @@ Models
   3. Onverzilverde rewardpunten
   4. Ongebruikte bountypunten
   5. # commits
-  6. # LOC
-  7. Geclaimde bountypunten
-  8. Vrij toegekende punten
+  6. Toegevoede lijnen
+  7. Gewijzigde lijnen
+  8. Verwijderde lijnen
+  9. Geclaimde bountypunten
+  10. Vrij toegekende punten
 - Bounty
   1. GitHub issue id
   2. Coder
