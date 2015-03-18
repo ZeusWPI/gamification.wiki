@@ -1,1 +1,21 @@
-Welcome to the gamification wiki!
+# Welcome to the gamification wiki!
+
+Gamification is a project that aims to get our members more involved.
+
+When you commit or fix an issue on a repository hosted by Zeus, you'll get gamification points.
+We're planning to let you spend these points on free drinks and Zeus-branded goodies.
+
+We're also getting some fancy scoreboards and grahps, which can grant you bragrights.
+
+# Progress
+The backend is mostly done.
+
+# Todo
+*Fancy interfaces
+*Achievements and badges
+*Integration with [Tab](https://github.com/ZeusWPI/Tab) for free drinks.
+
+# Contributing
+Get started [here](https://github.com/ZeusWPI/gamification/wiki/Getting-started).
+Please send your pull requests to the development branch.
+If you have any questions or need some help, feel free to poke iasoon.
