@@ -1,5 +1,5 @@
 1. Clone the project.
-2. Install `mysql` or `mariadb` locally and make sure the MySQL daemon is running.
+2. Install `mysql` or `mariadb` locally and make sure the MySQL daemon is running. For Mac, look [here](http://stackoverflow.com/a/6378429/1068495) when experiencing issues.
 3. Run `bin/setup_db.sh` to create necessary databases
 4. Run `bundle install` to install the gems.
 5. [Generate a GitHub token](https://github.com/settings/tokens/new).
