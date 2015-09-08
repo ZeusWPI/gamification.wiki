@@ -7,5 +7,5 @@
 7. Replace `<%= ENV["GITHUB_TOKEN"] %>` in `github_token: <%= ENV["GITHUB_TOKEN"] %>` with your token in `config/secrets.yml` under `test`.
 8. Update `config.repositories = ...` in `config/application.rb` to track some repositories.
 9. Run `bundle exec rspec` and make sure all tests succeed
-10. Run `rake db:reset` to load the database scheme and fill it. This might take a while.
+10. Run `bundle exec rake db:reset` to load the database scheme and fill it. This might take a while.
 11. Run `bundle exec rails server` to start the server.
